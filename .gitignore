@@ -1,0 +1,27 @@
+# 模型权重与断点文件（超过 GitHub 100MB 限制，留在 Google Drive）
+*.pth
+*.pt
+*.ckpt
+*.tmp
+saved_voc/
+checkpoints/
+
+# 数据集与压缩包
+datasets/
+raw_data/
+*.tar
+*.zip
+*.npy
+
+# Python 与 Jupyter / Colab 缓存
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# 日志与 TensorBoard 文件
+*.log
+events.out.tfevents.*
+
+# 系统自动生成的垃圾文件
+.DS_Store
+Thumbs.db
